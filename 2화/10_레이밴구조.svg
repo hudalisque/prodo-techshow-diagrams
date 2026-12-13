@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="'Noto Sans CJK KR','Noto Sans KR',sans-serif">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+    <path d="M0,0 L10,5 L0,10 z" fill="#111"/>
+  </marker>
+</defs>
+<rect width="1600" height="900" fill="#fff"/>
+
+<!-- title -->
+<text x="70" y="78" font-size="44" font-weight="900" fill="#111">레이밴 메타 안의 칩</text>
+<text x="70" y="120" font-size="25" fill="#666">칩 하나(AR1)가 소리·카메라·처리를 모두 맡는다 (3세대 칩은 비공개, 2세대 기준)</text>
+
+<!-- cloud -->
+<rect x="620" y="150" width="360" height="80" rx="40" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="800" y="202" font-size="32" font-weight="800" fill="#111" text-anchor="middle">메타 서버 · 메타 AI</text>
+<line x1="770" y1="238" x2="770" y2="278" stroke="#111" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="830" y1="278" x2="830" y2="238" stroke="#111" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="716" y="266" font-size="22" fill="#444" text-anchor="end">답변</text><circle cx="738" cy="259" r="15" fill="#111"/><text x="738" y="265" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">④</text>
+<circle cx="862" cy="259" r="15" fill="#111"/><text x="862" y="265" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">③</text><text x="886" y="266" font-size="22" fill="#444">음성 질문 · 사진</text>
+
+<!-- phone -->
+<rect x="650" y="282" width="300" height="80" rx="20" fill="#fff" stroke="#111" stroke-width="4"/>
+<text x="800" y="334" font-size="32" font-weight="800" fill="#111" text-anchor="middle">폰 · 메타 AI 앱</text>
+
+<!-- main chip -->
+<rect x="150" y="430" width="840" height="230" rx="24" fill="#fff" stroke="#111" stroke-width="5"/>
+<text x="180" y="490" font-size="42" font-weight="900" fill="#111">Snapdragon AR1 Gen 1</text>
+<text x="180" y="536" font-size="29" font-weight="700" fill="#111">소리·카메라·처리 모두 담당</text>
+<text x="180" y="580" font-size="25" fill="#444">안경 전용으로 설계된 칩 · 칩 안의 저전력 구역이 호출어 감지</text>
+<rect x="180" y="600" width="170" height="42" rx="21" fill="#111"/>
+<text x="265" y="630" font-size="23" font-weight="700" fill="#fff" text-anchor="middle">항상 켜짐</text>
+
+<!-- wireless chip -->
+<rect x="1080" y="430" width="410" height="230" rx="24" fill="#fff" stroke="#111" stroke-width="4" stroke-dasharray="14 8"/>
+<text x="1110" y="490" font-size="34" font-weight="900" fill="#111">무선 칩</text>
+<text x="1110" y="534" font-size="27" font-weight="700" fill="#111">Wi-Fi 6 · 블루투스 5.3</text>
+<text x="1110" y="576" font-size="24" fill="#444">AR1 짝 칩 (FastConnect)</text>
+<text x="1110" y="612" font-size="22" fill="#888">추정 · 메타 비공개</text>
+<line x1="990" y1="545" x2="1080" y2="545" stroke="#111" stroke-width="4" marker-start="url(#a)" marker-end="url(#a)"/>
+
+<!-- phone links from wireless -->
+<path d="M1220,430 L1220,340 Q1220,302 1180,302 L960,302" fill="none" stroke="#111" stroke-width="4" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M1360,430 L1360,382 Q1360,346 1320,346 L960,346" fill="none" stroke="#111" stroke-width="4" marker-end="url(#a)"/>
+<text x="975" y="392" font-size="26" font-weight="800" fill="#111">블루투스</text>
+<text x="975" y="420" font-size="20" fill="#444">음성 질문·통화·음악</text>
+<text x="1390" y="392" font-size="27" font-weight="800" fill="#111">Wi-Fi</text>
+<text x="1390" y="424" font-size="22" fill="#444">사진·영상·라이브</text>
+
+<circle cx="1045" cy="280" r="15" fill="#111"/><text x="1045" y="286" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">②</text><circle cx="1085" cy="280" r="15" fill="#111"/><text x="1085" y="286" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">⑤</text>
+<!-- peripherals -->
+<g text-anchor="middle">
+  
+  
+  <line x1="215" y1="720" x2="215" y2="666" stroke="#111" stroke-width="3.5" marker-end="url(#a)"/><circle cx="184" cy="692" r="15" fill="#111"/><text x="184" y="698" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">①</text>
+  <rect x="153" y="720" width="124" height="72" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="215" y="751" font-size="23" fill="#111">마이크</text>
+  <text x="215" y="779" font-size="18" fill="#555">6개</text>
+  <line x1="350" y1="660" x2="350" y2="714" stroke="#111" stroke-width="3.5" marker-end="url(#a)"/><circle cx="382" cy="692" r="15" fill="#111"/><text x="382" y="698" font-size="18" font-weight="800" fill="#fff" text-anchor="middle">⑥</text>
+  <rect x="288" y="720" width="124" height="72" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="350" y="751" font-size="23" fill="#111">스피커</text>
+  <text x="350" y="779" font-size="18" fill="#555">오픈이어 2개</text>
+  <line x1="485" y1="660" x2="485" y2="720" stroke="#111" stroke-width="3"/>
+  <rect x="423" y="720" width="124" height="72" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="485" y="751" font-size="23" fill="#111">카메라</text>
+  <text x="485" y="779" font-size="18" fill="#555">12MP</text>
+  <line x1="620" y1="660" x2="620" y2="720" stroke="#111" stroke-width="3"/>
+  <rect x="558" y="720" width="124" height="72" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="620" y="751" font-size="23" fill="#111">저장공간</text>
+  <text x="620" y="779" font-size="18" fill="#555">32GB</text>
+  <line x1="755" y1="660" x2="755" y2="720" stroke="#111" stroke-width="3"/>
+  <rect x="693" y="720" width="124" height="72" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="755" y="751" font-size="23" fill="#111">버튼·터치</text>
+  <text x="755" y="779" font-size="18" fill="#555">액션 버튼</text>
+  <line x1="890" y1="660" x2="890" y2="720" stroke="#111" stroke-width="3"/>
+  <rect x="828" y="720" width="124" height="72" rx="12" fill="#fff" stroke="#111" stroke-width="3"/>
+  <text x="890" y="751" font-size="23" fill="#111">배터리</text>
+  <text x="890" y="779" font-size="18" fill="#555">최대 9시간</text>
+</g>
+
+<!-- legend -->
+<rect x="1230" y="712" width="330" height="104" rx="14" fill="#fff" stroke="#bbb" stroke-width="2"/>
+<rect x="1252" y="732" width="46" height="26" rx="6" fill="#fff" stroke="#111" stroke-width="3"/>
+<text x="1312" y="753" font-size="20" fill="#111">공식 제원·분해 확인</text>
+<rect x="1252" y="772" width="46" height="26" rx="6" fill="#fff" stroke="#111" stroke-width="3" stroke-dasharray="7 5"/>
+<text x="1312" y="793" font-size="20" fill="#111">비공개 · AR1 구조로 추정</text>
+
+<!-- voice flow note -->
+<text x="70" y="836" font-size="23" fill="#111"><tspan font-weight="800">음성 질문 흐름</tspan>  ① 마이크 → AR1  ② 블루투스 → 폰 앱  ③ 메타 서버  ④ 답변 → 폰 앱  ⑤ 블루투스 → AR1  ⑥ 스피커</text>
+
+<text x="70" y="872" font-size="19" fill="#888">메타 공식 제원 · 칩은 2세대 분해 자료(AR1 Gen 1) 기준 · 무선 칩 구성은 추정 · 2026-11-10</text>
+</svg>
