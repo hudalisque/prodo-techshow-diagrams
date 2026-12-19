@@ -1,5 +1,8 @@
 # 프로도 테크쇼 — 다이어그램
 
+- 유튜브: https://youtube.com/@prodobaksa
+- 질문·심화 자료(디스코드): https://discord.gg/5pYX2rdQV
+
 YouTube 「프로도 테크쇼 · 차이나는 글래스」 1화~4화에 실제로 나온 다이어그램입니다.
 알리익스프레스 AI 안경(CY03)과 레이밴 메타 Gen 3의 구조·통신을 비교한 그림들입니다.
 
