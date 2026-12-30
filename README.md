@@ -92,7 +92,7 @@ YouTube 「프로도 테크쇼 · 차이나는 글래스」 1화~4화에 실제�
 | [ble_scan.py](6화/ble_scan.py) | ① 스캔 — 주변 BLE 기기를 10초간 찾아 안경 주소(address)를 확인 |
 | [ble_connect.py](6화/ble_connect.py) | ② 연결·창구 목록 — `python ble_connect.py <안경주소>` 로 연결해 서비스·특성 목록에서 쓰기 가능한 명령 창구를 찾음 |
 | [ble_write.py](6화/ble_write.py) | ③ 명령 쓰기 — 명령 창구(0xAA13)에 사진 찍기 프레임을 쓰고 응답(0xAA14)을 받음 |
-| [6화_BLE_스크립트_기술문서_v1.0.html](6화/6화_BLE_스크립트_기술문서_v1.0.html) | 세 스크립트의 기술 문서 |
+| [6화_BLE_스크립트_기술문서_v1.1.html](6화/6화_BLE_스크립트_기술문서_v1.1.html) | 세 스크립트의 기술 문서 (v1.1 · bleak 소스 링크 추가) |
 
 ---
 
